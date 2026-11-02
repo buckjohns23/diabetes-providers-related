@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-10-26 17:51:08",
+  "generated_utc": "2026-11-02 21:00:56",
   "count": 379,
   "providers": [
     {
@@ -16,7 +16,7 @@
       "state": "IN",
       "zip": "478422420",
       "enumeration_date": "2006-10-13",
-      "years_in_practice_proxy": 20.0
+      "years_in_practice_proxy": 20.1
     },
     {
       "npi": "1104024363",
@@ -48,7 +48,7 @@
       "state": "IN",
       "zip": "462376399",
       "enumeration_date": "2006-06-24",
-      "years_in_practice_proxy": 20.3
+      "years_in_practice_proxy": 20.4
     },
     {
       "npi": "1194065938",
@@ -288,7 +288,7 @@
       "state": "IN",
       "zip": "474213510",
       "enumeration_date": "2005-09-07",
-      "years_in_practice_proxy": 21.1
+      "years_in_practice_proxy": 21.2
     },
     {
       "npi": "1750382040",
@@ -320,7 +320,7 @@
       "state": "IN",
       "zip": "474214731",
       "enumeration_date": "2005-07-28",
-      "years_in_practice_proxy": 21.2
+      "years_in_practice_proxy": 21.3
     },
     {
       "npi": "1164470944",
@@ -416,7 +416,7 @@
       "state": "IN",
       "zip": "474213510",
       "enumeration_date": "2006-01-31",
-      "years_in_practice_proxy": 20.7
+      "years_in_practice_proxy": 20.8
     },
     {
       "npi": "1992268981",
@@ -448,7 +448,7 @@
       "state": "IN",
       "zip": "474213510",
       "enumeration_date": "2018-04-11",
-      "years_in_practice_proxy": 8.5
+      "years_in_practice_proxy": 8.6
     },
     {
       "npi": "1093329963",
@@ -608,7 +608,7 @@
       "state": "IN",
       "zip": "474032317",
       "enumeration_date": "2006-08-02",
-      "years_in_practice_proxy": 20.2
+      "years_in_practice_proxy": 20.3
     },
     {
       "npi": "1447255369",
@@ -640,7 +640,7 @@
       "state": "IN",
       "zip": "474035167",
       "enumeration_date": "2007-04-11",
-      "years_in_practice_proxy": 19.5
+      "years_in_practice_proxy": 19.6
     },
     {
       "npi": "1932363108",
@@ -704,7 +704,7 @@
       "state": "IN",
       "zip": "47403",
       "enumeration_date": "2013-05-17",
-      "years_in_practice_proxy": 13.4
+      "years_in_practice_proxy": 13.5
     },
     {
       "npi": "1780020826",
@@ -720,7 +720,7 @@
       "state": "IN",
       "zip": "474089059",
       "enumeration_date": "2013-05-16",
-      "years_in_practice_proxy": 13.4
+      "years_in_practice_proxy": 13.5
     },
     {
       "npi": "1164956504",
@@ -736,7 +736,7 @@
       "state": "IN",
       "zip": "474089059",
       "enumeration_date": "2017-04-12",
-      "years_in_practice_proxy": 9.5
+      "years_in_practice_proxy": 9.6
     },
     {
       "npi": "1700362670",
@@ -800,7 +800,7 @@
       "state": "IN",
       "zip": "476018602",
       "enumeration_date": "2010-06-23",
-      "years_in_practice_proxy": 16.3
+      "years_in_practice_proxy": 16.4
     },
     {
       "npi": "1376072785",
@@ -864,7 +864,7 @@
       "state": "IN",
       "zip": "471292390",
       "enumeration_date": "2023-03-07",
-      "years_in_practice_proxy": 3.6
+      "years_in_practice_proxy": 3.7
     },
     {
       "npi": "1447476528",
@@ -896,7 +896,7 @@
       "state": "IN",
       "zip": "471297800",
       "enumeration_date": "2025-03-04",
-      "years_in_practice_proxy": 1.6
+      "years_in_practice_proxy": 1.7
     },
     {
       "npi": "1497126668",
@@ -912,7 +912,7 @@
       "state": "IN",
       "zip": "471292278",
       "enumeration_date": "2015-10-14",
-      "years_in_practice_proxy": 11.0
+      "years_in_practice_proxy": 11.1
     },
     {
       "npi": "1396170437",
@@ -1008,7 +1008,7 @@
       "state": "IN",
       "zip": "472013235",
       "enumeration_date": "2008-06-25",
-      "years_in_practice_proxy": 18.3
+      "years_in_practice_proxy": 18.4
     },
     {
       "npi": "1265906291",
@@ -1072,7 +1072,7 @@
       "state": "IN",
       "zip": "472015687",
       "enumeration_date": "2016-09-02",
-      "years_in_practice_proxy": 10.1
+      "years_in_practice_proxy": 10.2
     },
     {
       "npi": "1801626429",
@@ -1200,7 +1200,7 @@
       "state": "IN",
       "zip": "473312833",
       "enumeration_date": "2008-04-09",
-      "years_in_practice_proxy": 18.5
+      "years_in_practice_proxy": 18.6
     },
     {
       "npi": "1811991615",
@@ -1376,7 +1376,7 @@
       "state": "IN",
       "zip": "477157909",
       "enumeration_date": "2025-11-20",
-      "years_in_practice_proxy": 0.9
+      "years_in_practice_proxy": 1.0
     },
     {
       "npi": "1326928011",
@@ -1392,7 +1392,7 @@
       "state": "IN",
       "zip": "477101715",
       "enumeration_date": "2025-09-04",
-      "years_in_practice_proxy": 1.1
+      "years_in_practice_proxy": 1.2
     },
     {
       "npi": "1194204404",
@@ -1584,7 +1584,7 @@
       "state": "IN",
       "zip": "477112789",
       "enumeration_date": "2018-04-15",
-      "years_in_practice_proxy": 8.5
+      "years_in_practice_proxy": 8.6
     },
     {
       "npi": "1447264544",
@@ -1600,7 +1600,7 @@
       "state": "IN",
       "zip": "477131227",
       "enumeration_date": "2006-07-27",
-      "years_in_practice_proxy": 20.2
+      "years_in_practice_proxy": 20.3
     },
     {
       "npi": "1255987335",
@@ -1792,7 +1792,7 @@
       "state": "IN",
       "zip": "477126517",
       "enumeration_date": "2012-11-15",
-      "years_in_practice_proxy": 13.9
+      "years_in_practice_proxy": 14.0
     },
     {
       "npi": "1376982371",
@@ -1808,7 +1808,7 @@
       "state": "IN",
       "zip": "477101674",
       "enumeration_date": "2013-06-24",
-      "years_in_practice_proxy": 13.3
+      "years_in_practice_proxy": 13.4
     },
     {
       "npi": "1972592285",
@@ -1891,6 +1891,22 @@
       "years_in_practice_proxy": 20.1
     },
     {
+      "npi": "1700966777",
+      "provider_type": "Organization",
+      "name": "DEACONESS MEMORIAL MEDICAL CENTER INC",
+      "credential": "",
+      "clinic": "DEACONESS MEMORIAL MEDICAL CENTER INC",
+      "taxonomy": "Family Medicine",
+      "is_endocrinologist": false,
+      "phone": "(812) 367-1906",
+      "address": "115 S MAIN ST",
+      "city": "FERDINAND",
+      "state": "IN",
+      "zip": "475329534",
+      "enumeration_date": "2006-10-16",
+      "years_in_practice_proxy": 20.0
+    },
+    {
       "npi": "1558674408",
       "provider_type": "Individual",
       "name": "NAWAR AL NASRALLAH, MD",
@@ -1936,7 +1952,7 @@
       "state": "IN",
       "zip": "461317308",
       "enumeration_date": "2009-12-22",
-      "years_in_practice_proxy": 16.8
+      "years_in_practice_proxy": 16.9
     },
     {
       "npi": "1114669132",
@@ -1952,7 +1968,7 @@
       "state": "IN",
       "zip": "461317308",
       "enumeration_date": "2022-04-11",
-      "years_in_practice_proxy": 4.5
+      "years_in_practice_proxy": 4.6
     },
     {
       "npi": "1700602026",
@@ -2016,7 +2032,7 @@
       "state": "IN",
       "zip": "461312732",
       "enumeration_date": "2006-09-05",
-      "years_in_practice_proxy": 20.1
+      "years_in_practice_proxy": 20.2
     },
     {
       "npi": "1902808199",
@@ -2133,9 +2149,9 @@
     {
       "npi": "1093973885",
       "provider_type": "Organization",
-      "name": "APOGEE MEDICAL GROUP INDIANA PC",
+      "name": "APOGEE MEDICAL GROUP, INDIANA, PC",
       "credential": "",
-      "clinic": "APOGEE MEDICAL GROUP INDIANA PC",
+      "clinic": "APOGEE MEDICAL GROUP, INDIANA, PC",
       "taxonomy": "Internal Medicine",
       "is_endocrinologist": false,
       "phone": "(574) 364-2510",
@@ -2160,7 +2176,7 @@
       "state": "IN",
       "zip": "461352212",
       "enumeration_date": "2022-04-15",
-      "years_in_practice_proxy": 4.5
+      "years_in_practice_proxy": 4.6
     },
     {
       "npi": "1659725430",
@@ -2224,7 +2240,7 @@
       "state": "IN",
       "zip": "461431080",
       "enumeration_date": "2020-07-30",
-      "years_in_practice_proxy": 6.2
+      "years_in_practice_proxy": 6.3
     },
     {
       "npi": "1780977751",
@@ -2320,7 +2336,7 @@
       "state": "IN",
       "zip": "461431072",
       "enumeration_date": "2006-07-27",
-      "years_in_practice_proxy": 20.2
+      "years_in_practice_proxy": 20.3
     },
     {
       "npi": "1043383276",
@@ -2336,7 +2352,7 @@
       "state": "IN",
       "zip": "461439825",
       "enumeration_date": "2006-11-16",
-      "years_in_practice_proxy": 19.9
+      "years_in_practice_proxy": 20.0
     },
     {
       "npi": "1598479222",
@@ -2368,7 +2384,7 @@
       "state": "IN",
       "zip": "461431072",
       "enumeration_date": "2008-05-20",
-      "years_in_practice_proxy": 18.4
+      "years_in_practice_proxy": 18.5
     },
     {
       "npi": "1790678266",
@@ -2560,7 +2576,7 @@
       "state": "IN",
       "zip": "461431070",
       "enumeration_date": "2006-03-08",
-      "years_in_practice_proxy": 20.6
+      "years_in_practice_proxy": 20.7
     },
     {
       "npi": "1407429160",
@@ -2624,7 +2640,7 @@
       "state": "IN",
       "zip": "461431072",
       "enumeration_date": "2006-07-27",
-      "years_in_practice_proxy": 20.2
+      "years_in_practice_proxy": 20.3
     },
     {
       "npi": "1346865318",
@@ -2672,7 +2688,7 @@
       "state": "IN",
       "zip": "461431082",
       "enumeration_date": "2018-05-21",
-      "years_in_practice_proxy": 8.4
+      "years_in_practice_proxy": 8.5
     },
     {
       "npi": "1407102338",
@@ -2688,7 +2704,7 @@
       "state": "IN",
       "zip": "46320",
       "enumeration_date": "2012-07-30",
-      "years_in_practice_proxy": 14.2
+      "years_in_practice_proxy": 14.3
     },
     {
       "npi": "1114120128",
@@ -2720,7 +2736,7 @@
       "state": "IN",
       "zip": "475428964",
       "enumeration_date": "2007-10-09",
-      "years_in_practice_proxy": 19.0
+      "years_in_practice_proxy": 19.1
     },
     {
       "npi": "1972565026",
@@ -2768,7 +2784,7 @@
       "state": "IN",
       "zip": "462601927",
       "enumeration_date": "2020-10-08",
-      "years_in_practice_proxy": 6.0
+      "years_in_practice_proxy": 6.1
     },
     {
       "npi": "1740973437",
@@ -2816,7 +2832,7 @@
       "state": "IN",
       "zip": "462542011",
       "enumeration_date": "2006-10-13",
-      "years_in_practice_proxy": 20.0
+      "years_in_practice_proxy": 20.1
     },
     {
       "npi": "1548912553",
@@ -2944,7 +2960,7 @@
       "state": "IN",
       "zip": "462378601",
       "enumeration_date": "2022-06-21",
-      "years_in_practice_proxy": 4.3
+      "years_in_practice_proxy": 4.4
     },
     {
       "npi": "1780844506",
@@ -3040,7 +3056,7 @@
       "state": "IN",
       "zip": "475462514",
       "enumeration_date": "2006-01-26",
-      "years_in_practice_proxy": 20.7
+      "years_in_practice_proxy": 20.8
     },
     {
       "npi": "1811788862",
@@ -3056,7 +3072,7 @@
       "state": "IN",
       "zip": "475462609",
       "enumeration_date": "2025-05-16",
-      "years_in_practice_proxy": 1.4
+      "years_in_practice_proxy": 1.5
     },
     {
       "npi": "1770374720",
@@ -3072,7 +3088,7 @@
       "state": "IN",
       "zip": "475462254",
       "enumeration_date": "2025-05-16",
-      "years_in_practice_proxy": 1.4
+      "years_in_practice_proxy": 1.5
     },
     {
       "npi": "1104617141",
@@ -3088,7 +3104,7 @@
       "state": "IN",
       "zip": "475461855",
       "enumeration_date": "2025-05-16",
-      "years_in_practice_proxy": 1.4
+      "years_in_practice_proxy": 1.5
     },
     {
       "npi": "1922899988",
@@ -3104,7 +3120,7 @@
       "state": "IN",
       "zip": "475462641",
       "enumeration_date": "2025-05-16",
-      "years_in_practice_proxy": 1.4
+      "years_in_practice_proxy": 1.5
     },
     {
       "npi": "1013890250",
@@ -3120,7 +3136,7 @@
       "state": "IN",
       "zip": "475463217",
       "enumeration_date": "2025-07-28",
-      "years_in_practice_proxy": 1.2
+      "years_in_practice_proxy": 1.3
     },
     {
       "npi": "1336068550",
@@ -3200,7 +3216,7 @@
       "state": "IN",
       "zip": "47546",
       "enumeration_date": "2012-06-21",
-      "years_in_practice_proxy": 14.3
+      "years_in_practice_proxy": 14.4
     },
     {
       "npi": "1104452200",
@@ -3344,7 +3360,7 @@
       "state": "IN",
       "zip": "475461413",
       "enumeration_date": "2006-04-11",
-      "years_in_practice_proxy": 20.5
+      "years_in_practice_proxy": 20.6
     },
     {
       "npi": "1881528974",
@@ -3616,7 +3632,7 @@
       "state": "IN",
       "zip": "479042134",
       "enumeration_date": "2010-08-02",
-      "years_in_practice_proxy": 16.2
+      "years_in_practice_proxy": 16.3
     },
     {
       "npi": "1881008647",
@@ -3696,7 +3712,7 @@
       "state": "IN",
       "zip": "472501607",
       "enumeration_date": "2016-01-27",
-      "years_in_practice_proxy": 10.7
+      "years_in_practice_proxy": 10.8
     },
     {
       "npi": "1255345278",
@@ -3712,7 +3728,7 @@
       "state": "IN",
       "zip": "472507328",
       "enumeration_date": "2006-07-27",
-      "years_in_practice_proxy": 20.2
+      "years_in_practice_proxy": 20.3
     },
     {
       "npi": "1548557630",
@@ -3840,7 +3856,7 @@
       "state": "IN",
       "zip": "461511840",
       "enumeration_date": "2009-12-21",
-      "years_in_practice_proxy": 16.8
+      "years_in_practice_proxy": 16.9
     },
     {
       "npi": "1538486899",
@@ -4064,7 +4080,7 @@
       "state": "IN",
       "zip": "461581788",
       "enumeration_date": "2020-04-14",
-      "years_in_practice_proxy": 6.5
+      "years_in_practice_proxy": 6.6
     },
     {
       "npi": "1346275963",
@@ -4112,7 +4128,7 @@
       "state": "IN",
       "zip": "46158",
       "enumeration_date": "2005-11-18",
-      "years_in_practice_proxy": 20.9
+      "years_in_practice_proxy": 21.0
     },
     {
       "npi": "1598948531",
@@ -4176,7 +4192,7 @@
       "state": "IN",
       "zip": "461581467",
       "enumeration_date": "2007-06-22",
-      "years_in_practice_proxy": 19.3
+      "years_in_practice_proxy": 19.4
     },
     {
       "npi": "1831738269",
@@ -4224,7 +4240,7 @@
       "state": "IN",
       "zip": "461581884",
       "enumeration_date": "2006-11-20",
-      "years_in_practice_proxy": 19.9
+      "years_in_practice_proxy": 20.0
     },
     {
       "npi": "1003665365",
@@ -4240,7 +4256,7 @@
       "state": "IN",
       "zip": "473045211",
       "enumeration_date": "2024-05-17",
-      "years_in_practice_proxy": 2.4
+      "years_in_practice_proxy": 2.5
     },
     {
       "npi": "1578765665",
@@ -4288,7 +4304,7 @@
       "state": "IN",
       "zip": "471504537",
       "enumeration_date": "2022-06-27",
-      "years_in_practice_proxy": 4.3
+      "years_in_practice_proxy": 4.4
     },
     {
       "npi": "1861961062",
@@ -4304,7 +4320,7 @@
       "state": "IN",
       "zip": "471508548",
       "enumeration_date": "2018-11-16",
-      "years_in_practice_proxy": 7.9
+      "years_in_practice_proxy": 8.0
     },
     {
       "npi": "1629355334",
@@ -4400,7 +4416,7 @@
       "state": "IN",
       "zip": "471508548",
       "enumeration_date": "2019-05-17",
-      "years_in_practice_proxy": 7.4
+      "years_in_practice_proxy": 7.5
     },
     {
       "npi": "1831115765",
@@ -4481,22 +4497,6 @@
       "zip": "471509483",
       "enumeration_date": "2006-08-15",
       "years_in_practice_proxy": 20.2
-    },
-    {
-      "npi": "1417555996",
-      "provider_type": "Individual",
-      "name": "KATHLEEN BOOK, PA-C",
-      "credential": "PA-C",
-      "clinic": "",
-      "taxonomy": "Physician Assistant",
-      "is_endocrinologist": false,
-      "phone": "(502) 893-0159",
-      "address": "108 W DAISY LN",
-      "city": "NEW ALBANY",
-      "state": "IN",
-      "zip": "471504537",
-      "enumeration_date": "2020-10-15",
-      "years_in_practice_proxy": 6.0
     },
     {
       "npi": "1699140954",
@@ -4640,7 +4640,7 @@
       "state": "IN",
       "zip": "473741157",
       "enumeration_date": "2008-09-04",
-      "years_in_practice_proxy": 18.1
+      "years_in_practice_proxy": 18.2
     },
     {
       "npi": "1295788362",
@@ -4656,7 +4656,7 @@
       "state": "IN",
       "zip": "475796044",
       "enumeration_date": "2006-05-18",
-      "years_in_practice_proxy": 20.4
+      "years_in_practice_proxy": 20.5
     },
     {
       "npi": "1942295324",
@@ -4720,7 +4720,7 @@
       "state": "IN",
       "zip": "472742640",
       "enumeration_date": "2006-04-13",
-      "years_in_practice_proxy": 20.5
+      "years_in_practice_proxy": 20.6
     },
     {
       "npi": "1033115977",
@@ -4736,7 +4736,7 @@
       "state": "IN",
       "zip": "472742311",
       "enumeration_date": "2005-06-24",
-      "years_in_practice_proxy": 21.3
+      "years_in_practice_proxy": 21.4
     },
     {
       "npi": "1437291218",
@@ -4800,7 +4800,7 @@
       "state": "IN",
       "zip": "47274",
       "enumeration_date": "2006-11-17",
-      "years_in_practice_proxy": 19.9
+      "years_in_practice_proxy": 20.0
     },
     {
       "npi": "1568973717",
@@ -4864,7 +4864,7 @@
       "state": "IN",
       "zip": "472742363",
       "enumeration_date": "2006-08-01",
-      "years_in_practice_proxy": 20.2
+      "years_in_practice_proxy": 20.3
     },
     {
       "npi": "1508094665",
@@ -5008,7 +5008,7 @@
       "state": "IN",
       "zip": "472742363",
       "enumeration_date": "2006-04-13",
-      "years_in_practice_proxy": 20.5
+      "years_in_practice_proxy": 20.6
     },
     {
       "npi": "1932893914",
@@ -5040,7 +5040,7 @@
       "state": "IN",
       "zip": "472742332",
       "enumeration_date": "2006-06-27",
-      "years_in_practice_proxy": 20.3
+      "years_in_practice_proxy": 20.4
     },
     {
       "npi": "1710316062",
@@ -5200,7 +5200,7 @@
       "state": "IN",
       "zip": "461768580",
       "enumeration_date": "2006-07-27",
-      "years_in_practice_proxy": 20.2
+      "years_in_practice_proxy": 20.3
     },
     {
       "npi": "1992265490",
@@ -5488,7 +5488,7 @@
       "state": "IN",
       "zip": "478827523",
       "enumeration_date": "2006-08-02",
-      "years_in_practice_proxy": 20.2
+      "years_in_practice_proxy": 20.3
     },
     {
       "npi": "1124441332",
@@ -5536,7 +5536,7 @@
       "state": "IN",
       "zip": "478024522",
       "enumeration_date": "2006-10-12",
-      "years_in_practice_proxy": 20.0
+      "years_in_practice_proxy": 20.1
     },
     {
       "npi": "1962586198",
@@ -5648,7 +5648,7 @@
       "state": "IN",
       "zip": "478091903",
       "enumeration_date": "2026-01-28",
-      "years_in_practice_proxy": 0.7
+      "years_in_practice_proxy": 0.8
     },
     {
       "npi": "1730179953",
@@ -5760,7 +5760,7 @@
       "state": "IN",
       "zip": "478071061",
       "enumeration_date": "2022-06-21",
-      "years_in_practice_proxy": 4.3
+      "years_in_practice_proxy": 4.4
     },
     {
       "npi": "1518305689",
@@ -5968,7 +5968,7 @@
       "state": "IN",
       "zip": "475911038",
       "enumeration_date": "2018-08-02",
-      "years_in_practice_proxy": 8.2
+      "years_in_practice_proxy": 8.3
     },
     {
       "npi": "1770648883",
@@ -6000,7 +6000,7 @@
       "state": "IN",
       "zip": "475911340",
       "enumeration_date": "2006-03-09",
-      "years_in_practice_proxy": 20.6
+      "years_in_practice_proxy": 20.7
     },
     {
       "npi": "1851580823",
@@ -6064,7 +6064,7 @@
       "state": "IN",
       "zip": "475911038",
       "enumeration_date": "2015-01-29",
-      "years_in_practice_proxy": 11.7
+      "years_in_practice_proxy": 11.8
     }
   ]
 }
